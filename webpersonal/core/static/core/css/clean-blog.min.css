@@ -1,0 +1,170 @@
+/* GENERAL STYLES */
+body {
+  font-size: 20px;
+  color: #7a003c; /* Rojo vino para texto principal */
+  font-family: Lora, 'Times New Roman', serif;
+}
+
+p {
+  line-height: 1.5;
+  margin: 10px 0 10px;
+}
+
+p a {
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 800;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: #7a003c;
+  transition: all .2s;
+}
+
+a:focus, a:hover {
+  color: #e91e63; /* Rosa fuerte para enlaces activos */
+}
+
+blockquote {
+  font-style: italic;
+  color: #c2185b; /* Rosa oscuro para citas */
+}
+
+.avatar {
+  width: 100%;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+.section-heading {
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 30px;
+}
+
+.caption {
+  font-size: 14px;
+  font-style: italic;
+  display: block;
+  margin: 0;
+  padding: 10px;
+  text-align: center;
+  border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+/* TEXT SELECTION */
+::selection {
+  color: #fff;
+  background: #e91e63;
+  text-shadow: none;
+}
+
+::-moz-selection {
+  color: #fff;
+  background: #e91e63;
+  text-shadow: none;
+}
+
+img::selection,
+img::-moz-selection {
+  background: transparent;
+}
+
+/* NAVIGATION */
+#mainNav {
+  position: absolute;
+  width: 100%;
+  border-bottom: 1px solid #f8bbd0;
+  background-color: #fff0f5;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  z-index: 10;
+}
+
+#mainNav .navbar-brand {
+  font-weight: 800;
+  color: #7a003c;
+}
+
+#mainNav .navbar-toggler {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 13px;
+  text-transform: uppercase;
+  color: #7a003c;
+}
+
+#mainNav .navbar-nav > li.nav-item > a {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #7a003c;
+}
+
+#mainNav .navbar-nav > li.nav-item > a:focus,
+#mainNav .navbar-nav > li.nav-item > a:hover {
+  color: #e91e63;
+}
+
+/* HEADER BACKGROUND */
+header.masthead {
+  margin-bottom: 50px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  height: 400px;
+  z-index: 0;
+}
+
+header.masthead .overlay {
+  background-color: rgba(122, 0, 60, 0.3); /* Rojo vino con transparencia */
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+header.masthead .page-heading,
+header.masthead .post-heading,
+header.masthead .site-heading {
+  padding: 200px 0 150px;
+  color: #fff;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+header.masthead .page-heading h1,
+header.masthead .site-heading h1 {
+  font-size: 50px;
+  margin-top: 0;
+}
+
+header.masthead .subheading {
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.1;
+  margin: 10px 0 0;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background-color: #e91e63;
+  border-color: #e91e63;
+}
+
+.btn-primary:active,
+.btn-primary:focus,
+.btn-primary:hover {
+  color: #fff;
+  background-color: #c2185b !important;
+  border-color: #c2185b !important;
+}
